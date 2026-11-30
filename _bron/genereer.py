@@ -758,6 +758,10 @@ pagina("interieurontwerp.html", "Interieurontwerp – Fierdesign light & interio
 
 # ------------------------------------------------------------------ oude adressen: doorverwijzen
 def doorverwijzing(pad, doel, naam):
+    # 'doel' is een adres vanaf de hoofdmap; voor bestanden in submappen wordt het relatief gemaakt,
+    # zodat het zowel op fierdesign.nl als op renate-web.github.io/fier-design-website/ werkt.
+    doel = "../" * pad.count("/") + doel
+    os.makedirs(os.path.dirname(os.path.join(UIT, pad)) or UIT, exist_ok=True)
     with open(os.path.join(UIT, pad), "w", encoding="utf-8") as f:
         f.write(f"""<!DOCTYPE html>
 <html lang="nl"><head><meta charset="UTF-8"><meta name="robots" content="noindex">
@@ -770,6 +774,33 @@ def doorverwijzing(pad, doel, naam):
 doorverwijzing("opdrachtgevers.html", "interieurontwerp.html#particulier", "Interieurontwerp – voor wie")
 doorverwijzing("diensten.html", "lichtontwerp.html", "Lichtontwerp")
 doorverwijzing("referenties.html", "projecten.html", "Projecten")
+
+# Adressen van de oude WordPress-site (fierdesign.nl), zie het overzicht redirects-fierdesign.md (30-11-2026).
+# WordPress-adressen eindigen op '/', daarom komt elke doorverwijzing als index.html in een map met de oude naam.
+WP_DOORVERWIJZINGEN = [
+    # pagina's
+    ("contact", "contact.html", "Contact"),
+    ("over-mij", "over-mij.html", "Over Fierdesign"),
+    ("22-2", "over-mij.html", "Over Fierdesign"),
+    ("algemene-voorwaarden", "algemene-voorwaarden.html", "Algemene voorwaarden"),
+    ("projecten-2", "projecten.html", "Projecten"),
+    ("referenties", "projecten.html", "Projecten"),
+    # automatische WordPress-adressen
+    ("category/uncategorized", "projecten.html", "Projecten"),
+    ("author/renateheeringa", "over-mij.html", "Over Fierdesign"),
+    ("author/saskia_pouwhotmail-com", "index.html", "Home"),
+    ("feed", "index.html", "Home"),
+]
+# projecten: zelfde naam, nu in de map projecten/
+for _slug in ["jaren-50-uitbouw-gezinswoning", "uniek-wonen-in-een-school",
+              "maatwerk-en-karakter-in-split-level-woning", "jaren-30-in-een-nieuw-jasje",
+              "kleur-in-nieuwbouw", "vakantiehuisje-in-de-duinen", "loft-aan-het-water",
+              "wonen-in-een-kapel", "functionele-blikvanger", "duurzaam-en-elegant-verbouwen",
+              "gezinswoning-met-smaak"]:
+    WP_DOORVERWIJZINGEN.append((_slug, f"projecten/{_slug}.html", "Project"))
+
+for _oud, _doel, _naam in WP_DOORVERWIJZINGEN:
+    doorverwijzing(f"{_oud}/index.html", _doel, _naam)
 
 # ------------------------------------------------------------------ over mij
 pagina("over-mij.html", "Over Fierdesign – licht- en interieurontwerp", "Fierdesign ontwerpt licht en interieur voor woningen, horeca en bedrijfsruimtes. Ontwerper Renate Heeringa Popma combineert een achtergrond in mode met lichtontwerp.",

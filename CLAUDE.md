@@ -22,3 +22,4 @@
 - Sinds 23-11-2026 staat de nieuwe opzet (voorheen "concept 2") live: menu Home · Lichtontwerp · Interieurontwerp · Projecten · Over Fierdesign · Contact.
 - De vorige versie (concept 1) is bewaard in de branch `concept-1` en kan altijd worden teruggezet.
 - De oude adressen `diensten.html`, `opdrachtgevers.html` en `referenties.html` sturen automatisch door naar de nieuwe pagina's.
+- Sinds 30-11-2026 sturen ook alle adressen van de oude WordPress-site (bv. `/contact/`, `/loft-aan-het-water/`) door naar de nieuwe pagina's: lijst `WP_DOORVERWIJZINGEN` in `genereer.py`, elk als `<oude-naam>/index.html`. De homepage-ankers `#interieur` en `#lichtontwerp` worden in `assets/site.js` doorgestuurd.

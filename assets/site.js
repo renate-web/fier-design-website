@@ -88,3 +88,10 @@
   var m = location.search.match(/filter=(particulier|zakelijk)/);
   if (m) zet(m[1]);
 })();
+
+// Oude WordPress-ankers op de homepage (fierdesign.nl/#interieur, /#lichtontwerp) doorsturen
+(function () {
+  var doelen = { '#interieur': 'interieurontwerp.html', '#lichtontwerp': 'lichtontwerp.html' };
+  var doel = doelen[window.location.hash];
+  if (doel && /(\/|index\.html)$/.test(window.location.pathname)) window.location.replace(doel);
+})();
