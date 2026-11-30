@@ -234,7 +234,8 @@ Door handbewerkte materiaaltechnieken toe te passen (beton ciré op wand en vloe
      ["2024/04/2-THEMA-1-1024x699.jpg", "2024/04/2A.-VLEKKENPLAN-1-1024x699.jpg", "2024/04/2A1.-LICHTPUNTEN-1-1024x698.jpg",
       "2024/04/2B.-LICHTZONES-1-1024x698.jpg", "2024/04/6A.-PLAN-LAYERED-1-1024x699.jpg", "2024/04/6B-PL-1-1-1024x699.jpg",
       "2024/12/Kleur-in-nieuwbouw.png"],
-     ["2024/04/IMG_3820-scaled.jpg", "2024/04/IMG_4258-scaled.jpg", "2024/04/IMG_4520-scaled.jpg", "2024/04/IMG_4330-scaled.jpg"])
+     ["2024/04/IMG_3820-scaled.jpg", "2024/04/IMG_4258-scaled.jpg", "2024/04/IMG_4520-scaled.jpg", "2024/04/IMG_4330-scaled.jpg"] +
+     ["assets/beeld/projecten/kleur-in-nieuwbouw/" + f + ".jpg" for f in ("tijdens-1-schilder-gang", "tijdens-2-verf", "tijdens-3-keuken-betonlook", "tijdens-4-toilet", "tijdens-5-overloop", "tijdens-6-vloer", "tijdens-7-keuken-vloer", "tijdens-8-koelkastwand")])
 
 lo = "2026/11/{}.png"
 proj("loft-aan-het-water", "Loft aan het water", "2026/11/1.LOFT_-7.png",
