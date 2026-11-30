@@ -255,9 +255,9 @@ proj("wonen-in-een-kapel", "Wonen in een kapel", "2024/08/header_img_kerk-1920x1
      """Deze voormalige kapel was al omgebouwd tot een prachtige woonruimte met een strakke witte keuken. Voor de nieuwe eigenaar heb ik een ontwerp gemaakt met veel aandacht voor licht en warmte en een persoonlijke touch.
 
 Door een prachtig behang met een natuurlijk tafereel toe te voegen is er sfeer, diepte en warmte in de keuken gekomen. Met het lichtplan is door het hele huis zowel functioneel licht als sfeerlicht toegevoegd. Met prachtige eyecatching armaturen heeft iedere ruimte de aandacht gekregen die het verdient en komt de originele architectuur nog beter tot zijn recht.""",
-     [kp.format(x) for x in ("header_img_kerk", "IMG_3027-1", "IMG_2976-1", "1-1", "IMG_2990-1", "2-1", "3-1", "IMG_2978-1", "IMG_3018", "IMG_2996-1", "IMG_3010")],
+     [kp.format(x) for x in ("header_img_kerk", "IMG_3027-1", "IMG_2976-1", "1-1", "IMG_2990-1", "IMG_2978-1", "IMG_3018", "IMG_2996-1", "IMG_3010")],
      [kp.format(x) for x in ("2A.-CONCEPT", "4B1", "4C", "5A1", "5B", "5C-2", "6A", "6B", "6C", "6D", "6E", "6F", "6G", "6H")],
-     [kp.format("1.VOOR_")])
+     [kp.format(x) for x in ("1.VOOR_", "2-1", "3-1")])
 
 dz = "2024/04/{}.jpg"
 proj("duurzaam-en-elegant-verbouwen", "Duurzaam en elegant verbouwen", "2024/04/IMG_8570-scaled.jpg",
