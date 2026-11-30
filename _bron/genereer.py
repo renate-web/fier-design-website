@@ -125,11 +125,11 @@ def bron(x, r=""):
 
 def proj(slug, titel, kaart, quote, tekst, resultaat, ontwerp=(), voor=(), voorna=(), doel="particulier",
          ontwerp_intro="Concept, moodboards, indelings- en lichtplannen: zo kwam het ontwerp stap voor stap tot stand.",
-         resultaat_titel="Het resultaat", voor_titel="Voor en tijdens de verbouwing", video=None, label=None):
+         resultaat_titel="Het resultaat", voor_titel="Voor en tijdens de verbouwing", video=None, label=None, voor_klein=False):
     P.append(dict(slug=slug, titel=titel, kaart=_pad(kaart), quote=quote, tekst=tekst,
                   resultaat=[_pad(x) for x in resultaat], ontwerp=[_pad(x) for x in ontwerp],
                   voor=[_pad(x) for x in voor], voorna=[(_pad(a), _pad(b)) for a, b in voorna], doel=doel,
-                  ontwerp_intro=ontwerp_intro, resultaat_titel=resultaat_titel, voor_titel=voor_titel, video=video, label=label))
+                  ontwerp_intro=ontwerp_intro, resultaat_titel=resultaat_titel, voor_titel=voor_titel, video=video, label=label, voor_klein=voor_klein))
 
 
 SP = "assets/beeld/projecten/strandpaviljoen/"
@@ -162,7 +162,8 @@ In het ontwerp stond de dynamiek van het gezin centraal. Materialisering en func
 De keuken kreeg een royaal kookeiland met natuurstenen blad en extra zitplekken. Door het lichtplan is zowel een sfeervol als functioneel sterk beeld ontstaan.""",
      [g50.format(n) for n in (9, 7, 20, 18, 14, 12, 36, 34, 29, 28, 25, 19, 16, 4, 2)] + ["2026/11/interieur-ontwerp-amsterdam-.jpg"],
      ["2026/11/1.CONCEPT-MOODBOARD-1024x724.png", "2026/11/2.CONCEPT-INDELINGSPLAN-1024x721.png", "2026/11/2.CONCEPT-SHOPPING-1024x721.png"],
-     ["assets/beeld/projecten/jaren-50/" + f + ".jpg" for f in ("voor-1-woonkamer", "voor-5-keuken", "tijdens-4-uitbouw-bouw", "tijdens-2-planken", "tijdens-3-uitbouw-daklicht")])
+     ["assets/beeld/projecten/jaren-50/" + f + ".jpg" for f in ("voor-1-woonkamer", "voor-5-keuken", "tijdens-4-uitbouw-bouw", "tijdens-2-planken", "tijdens-3-uitbouw-daklicht")],
+     voor_klein=True)
 
 proj("uniek-wonen-in-een-school", "Uniek wonen in een school", "2025/07/slider-5.jpg",
      "De plafondhoge maatwerkkasten en vensterzitjes in een zachte groene tint verbinden de ruimte en halen buiten naar binnen.",
@@ -376,11 +377,11 @@ VAK = {
 PS = {p["slug"]: p for p in P}
 
 
-def galerij(beelden, titel, r="../"):
+def galerij(beelden, titel, r="../", klein=False):
     knoppen = "\n".join(
         f'<button type="button" data-groot="{bron(b, r)}"><img src="{bron(b, r)}" alt="{e(titel)}, foto {i + 1}" loading="lazy" decoding="async"></button>'
         for i, b in enumerate(beelden))
-    return f'<div class="galerij">\n{knoppen}\n</div>'
+    return f'<div class="galerij{" galerij--klein" if klein else ""}">\n{knoppen}\n</div>'
 
 
 REF = [
@@ -459,7 +460,7 @@ for p in P:
         blokken.append(f"""  <section class="sectie" aria-labelledby="voor">
     <div class="wrap">
       <h2 id="voor">{e(p['voor_titel'])}</h2>
-      {galerij(p['voor'], p['titel'] + ' – voor')}
+      {galerij(p['voor'], p['titel'] + ' – voor', klein=p['voor_klein'])}
     </div>
   </section>""")
     inhoud = f"""  <article>
