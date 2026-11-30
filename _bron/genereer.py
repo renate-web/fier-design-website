@@ -205,11 +205,11 @@ Het opvallende behang in de leefkeuken en het zorgvuldig ontworpen lichtplan zor
 
 In de living zorgt een op maat gemaakte wandkast met geïntegreerde werkplek voor een praktische én stijlvolle oplossing. Zo is er nu een fijne plek om te spelen en te werken, mét volop opbergruimte.""",
      ["2025/03/1.jarendertig-interieurontwer-kleur-maatwerk-scaled.jpeg", "2025/07/IMG_2435.jpg", "2025/07/IMG_2408-scaled.jpg",
-      "2025/07/IMG_2403-scaled.jpg", "2025/07/IMG_2412-scaled.jpg"],
+      "2025/07/IMG_2403-scaled.jpg", "2025/07/IMG_2412-scaled.jpg", "2025/07/1-1.jpg", "2025/07/1A.jpg", "2025/07/1B.jpg", "2025/07/1C.jpg"],
      ["2025/07/1.START_.jpg", "2025/07/2.START_.jpg", "2025/07/3.START_.jpg", "2025/07/4.START_.jpg", "2025/07/5.START_.jpg",
       "2025/07/6.START_.jpg", "2025/07/3.1-.jpg", "2025/07/3.2-2.jpg", "2025/07/3.3-2.jpg", "2025/07/4.1-2.jpg", "2025/07/4.2.jpg",
       "2025/07/5.1.jpg", "2025/07/5.2.jpg", "2025/07/5.3.jpg", "2025/07/6.1.jpg", "2025/07/7.2.jpg", "2025/07/7.3.jpg",
-      "2025/07/9.7.jpg", "2025/07/9.8.jpg", "2025/07/1-1.jpg", "2025/07/1A.jpg", "2025/07/1B.jpg", "2025/07/1C.jpg",
+      "2025/07/9.7.jpg", "2025/07/9.8.jpg",
       "assets/beeld/projecten/jaren-30/ontwerp-stalen-1.jpg", "assets/beeld/projecten/jaren-30/ontwerp-stalen-2.jpg"],
      ["assets/beeld/projecten/jaren-30/" + f + ".jpg" for f in ("voor-3-keuken-hoek", "voor-4-eethoek", "voor-5-eetkamer-gang", "voor-6-keuken", "voor-7-doorkijk-woonkamer", "voor-8-woonkamer")] +
      ["2025/07/PHOTO-2023-03-07-10-38-36.jpg", "2025/07/PHOTO-2023-03-14-15-03-40.jpg", "2025/07/PHOTO-2023-03-27-16-40-46.jpg"])
