@@ -297,7 +297,7 @@ De woning heeft een jaren ’90-architectuur met strakke lijnen. Daarom heb ik b
      ["2024/04/IMG_7432-scaled.jpg", "2024/04/IMG_8189-scaled.jpg", "2024/04/IMG_7442-scaled.jpg"],
      [],
      ["2024/04/IMG_5183-scaled.jpg", "2024/04/IMG_4780-scaled.jpg", "2024/04/IMG_5386-scaled.jpg",
-      "2024/04/IMG_3738-rotated.jpeg", "2024/04/IMG_3730-rotated.jpeg", "2024/04/IMG_4623-1.jpeg", "2024/04/006A.jpeg"])
+      "2024/04/IMG_3738-rotated.jpeg", "2024/04/IMG_3730-rotated.jpeg", "2024/04/IMG_4623-1.jpeg"])
 
 RB = "assets/beeld/projecten/restaurant-brouwerij/"
 proj("lichtplan-restaurant-brouwerij", "Lichtconcept voor een restaurant in een brouwerij", RB + "impressie-0-hal-daklicht-bar.jpg",
