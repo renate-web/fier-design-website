@@ -162,7 +162,7 @@ In het ontwerp stond de dynamiek van het gezin centraal. Materialisering en func
 De keuken kreeg een royaal kookeiland met natuurstenen blad en extra zitplekken. Door het lichtplan is zowel een sfeervol als functioneel sterk beeld ontstaan.""",
      [g50.format(n) for n in (9, 7, 20, 18, 14, 12, 36, 34, 29, 28, 25, 19, 16, 4, 2)] + ["2026/11/interieur-ontwerp-amsterdam-.jpg"],
      ["2026/11/1.CONCEPT-MOODBOARD-1024x724.png", "2026/11/2.CONCEPT-INDELINGSPLAN-1024x721.png", "2026/11/2.CONCEPT-SHOPPING-1024x721.png"],
-     [])
+     ["assets/beeld/projecten/jaren-50/" + f + ".jpg" for f in ("voor-1-woonkamer", "voor-5-keuken", "tijdens-4-uitbouw-bouw", "tijdens-2-planken", "tijdens-3-uitbouw-daklicht")])
 
 proj("uniek-wonen-in-een-school", "Uniek wonen in een school", "2025/07/slider-5.jpg",
      "De plafondhoge maatwerkkasten en vensterzitjes in een zachte groene tint verbinden de ruimte en halen buiten naar binnen.",
