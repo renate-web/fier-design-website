@@ -204,7 +204,7 @@ Door de functies van de ruimtes helder te definiëren, ontstond een logische en 
 Het opvallende behang in de leefkeuken en het zorgvuldig ontworpen lichtplan zorgen samen voor een sfeervolle beleving in elke hoek van de ruimte. De mix van richtbare spots en unieke armaturen creëert een eigentijdse, warme ambiance.
 
 In de living zorgt een op maat gemaakte wandkast met geïntegreerde werkplek voor een praktische én stijlvolle oplossing. Zo is er nu een fijne plek om te spelen en te werken, mét volop opbergruimte.""",
-     ["2025/03/1.jarendertig-interieurontwer-kleur-maatwerk-scaled.jpeg", "2025/07/1-1.jpg", "2025/07/1A.jpg", "2025/07/1B.jpg", "2025/07/1C.jpg" +
+     ["2025/03/1.jarendertig-interieurontwer-kleur-maatwerk-scaled.jpeg", "2025/07/1-1.jpg", "2025/07/1A.jpg", "2025/07/1B.jpg", "2025/07/1C.jpg"] +
      ["assets/beeld/projecten/jaren-30/" + f + ".jpg" for f in ("resultaat-4-woonkamer", "resultaat-3-werkplek", "resultaat-2-leeslampen-raam", "resultaat-6-wandlampen-gang", "resultaat-7-wandlamp-kast", "resultaat-5-wandlamp", "resultaat-1-wandlampen")],
      ["2025/07/2.START_.jpg", "2025/07/3.START_.jpg", "2025/07/4.START_.jpg", "2025/07/5.START_.jpg",
       "2025/07/6.START_.jpg", "2025/07/3.2-2.jpg", "2025/07/3.3-2.jpg",
