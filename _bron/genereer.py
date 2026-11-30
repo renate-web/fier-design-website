@@ -210,6 +210,7 @@ In de living zorgt een op maat gemaakte wandkast met geïntegreerde werkplek voo
       "2025/07/6.START_.jpg", "2025/07/3.1-.jpg", "2025/07/3.2-2.jpg", "2025/07/3.3-2.jpg", "2025/07/4.1-2.jpg", "2025/07/4.2.jpg",
       "2025/07/5.1.jpg", "2025/07/5.2.jpg", "2025/07/5.3.jpg", "2025/07/6.1.jpg", "2025/07/7.2.jpg", "2025/07/7.3.jpg",
       "2025/07/9.7.jpg", "2025/07/9.8.jpg", "2025/07/1-1.jpg", "2025/07/1A.jpg", "2025/07/1B.jpg", "2025/07/1C.jpg"],
+     ["assets/beeld/projecten/jaren-30/" + f + ".jpg" for f in ("voor-1-stalen", "voor-2-kleurstalen", "voor-3-keuken-hoek", "voor-4-eethoek", "voor-5-eetkamer-gang", "voor-6-keuken", "voor-7-doorkijk-woonkamer", "voor-8-woonkamer")] +
      ["2025/07/PHOTO-2023-03-07-10-38-36.jpg", "2025/07/PHOTO-2023-03-14-15-03-40.jpg", "2025/07/PHOTO-2023-03-27-16-40-46.jpg"])
 
 ek = "2024/{}/{}Amsterdam-Ertskade-by-Lilian-{}.jpg"
