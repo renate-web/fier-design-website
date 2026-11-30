@@ -253,12 +253,12 @@ Overdag krijgt het daglicht alle ruimte, ’s avonds zorgen gelaagde, dimbare li
      [lo.format(x) for x in ("1.LOFT-LICHT", "2.LOFT-LICHT", "3.LOFT-LICHT")])
 
 kp = "2024/08/{}.jpg"
-proj("wonen-in-een-kapel", "Wonen in een kapel", "2024/08/header_img_kerk-1920x1112.jpg",
+proj("wonen-in-een-kapel", "Wonen in een kapel", "assets/beeld/projecten/kapel/opening-kapel.jpg",
      "In het oog springende armaturen geven de ruimte nog meer warmte.",
      """Deze voormalige kapel was al omgebouwd tot een prachtige woonruimte met een strakke witte keuken. Voor de nieuwe eigenaar heb ik een ontwerp gemaakt met veel aandacht voor licht en warmte en een persoonlijke touch.
 
 Door een prachtig behang met een natuurlijk tafereel toe te voegen is er sfeer, diepte en warmte in de keuken gekomen. Met het lichtplan is door het hele huis zowel functioneel licht als sfeerlicht toegevoegd. Met prachtige eyecatching armaturen heeft iedere ruimte de aandacht gekregen die het verdient en komt de originele architectuur nog beter tot zijn recht.""",
-     [kp.format(x) for x in ("header_img_kerk", "IMG_3027-1", "IMG_2976-1", "1-1", "IMG_2990-1", "IMG_2978-1", "IMG_3018", "IMG_2996-1", "IMG_3010")],
+     ["assets/beeld/projecten/kapel/opening-kapel.jpg"] + [kp.format(x) for x in ("IMG_3027-1", "IMG_2976-1", "1-1", "IMG_2990-1", "IMG_2978-1", "IMG_3018", "IMG_2996-1", "IMG_3010")],
      [kp.format(x) for x in ("2A.-CONCEPT", "4B1", "4C", "5A1", "5B", "5C-2", "6A", "6B", "6C", "6D", "6E", "6F", "6G", "6H")],
      [kp.format(x) for x in ("2-1", "3-1")] +
      ["assets/beeld/projecten/kapel/" + f + ".jpg" for f in ("tijdens-3-concept-stalen", "tijdens-4-lichtplan", "tijdens-2-plafond-bespreken", "tijdens-1-behang-keuken")])
