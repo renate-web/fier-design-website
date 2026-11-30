@@ -210,9 +210,7 @@ In de living zorgt een op maat gemaakte wandkast met geïntegreerde werkplek voo
       "2025/07/6.START_.jpg", "2025/07/3.1-.jpg", "2025/07/3.2-2.jpg", "2025/07/3.3-2.jpg", "2025/07/4.1-2.jpg", "2025/07/4.2.jpg",
       "2025/07/5.1.jpg", "2025/07/5.2.jpg", "2025/07/5.3.jpg", "2025/07/6.1.jpg", "2025/07/7.2.jpg", "2025/07/7.3.jpg",
       "2025/07/9.7.jpg", "2025/07/9.8.jpg", "2025/07/1-1.jpg", "2025/07/1A.jpg", "2025/07/1B.jpg", "2025/07/1C.jpg"],
-     ["2025/07/Schermafbeelding-2019-05-10-om-12.21.24.jpg", "2025/07/Schermafbeelding-2019-05-10-om-12.22.06.jpg",
-      "2025/07/Schermafbeelding-2019-05-10-om-12.22.34.jpg", "2025/07/Schermafbeelding-2019-05-10-om-12.22.45.jpg",
-      "2025/07/PHOTO-2023-03-07-10-38-36.jpg", "2025/07/PHOTO-2023-03-14-15-03-40.jpg", "2025/07/PHOTO-2023-03-27-16-40-46.jpg"])
+     ["2025/07/PHOTO-2023-03-07-10-38-36.jpg", "2025/07/PHOTO-2023-03-14-15-03-40.jpg", "2025/07/PHOTO-2023-03-27-16-40-46.jpg"])
 
 ek = "2024/{}/{}Amsterdam-Ertskade-by-Lilian-{}.jpg"
 proj("functionele-blikvanger", "Functionele blikvanger", "2024/07/1.-Amsterdam-Ertskade-by-Lilian-5-v2.jpg",
