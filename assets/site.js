@@ -22,22 +22,54 @@
   }, 6000);
 })();
 
-// Beeldwissel (bijv. lichtplan op Diensten): wisselt rustig, klik vergroot
+// Beeldwissel (bijv. lichtplan op Lichtontwerp): wisselt rustig, swipen of stip aantikken wisselt, klik vergroot
+function fdSwipe(el, links, rechts) {
+  var x0 = null, y0 = null;
+  el.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) { x0 = null; return; }
+    x0 = e.touches[0].clientX; y0 = e.touches[0].clientY;
+  }, { passive: true });
+  el.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    x0 = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+      el.dataset.geswiped = '1';
+      setTimeout(function () { delete el.dataset.geswiped; }, 400);
+      if (dx < 0) links(); else rechts();
+    }
+  });
+  // een swipe mag niet ook als klik (vergroten) tellen
+  el.addEventListener('click', function (e) {
+    if (el.dataset.geswiped) { e.stopPropagation(); e.preventDefault(); }
+  }, true);
+}
+
 (function () {
   document.querySelectorAll('.wissel').forEach(function (w) {
     var beelden = w.querySelectorAll('.wissel__beeld');
     var stippen = w.querySelectorAll('.wissel__stippen span');
     if (beelden.length < 2) return;
-    var i = 0;
-    if (stippen[0]) stippen[0].classList.add('actief');
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    setInterval(function () {
+    var i = 0, timer = null;
+    var rustig = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function ga(n) {
       beelden[i].classList.remove('zichtbaar');
       if (stippen[i]) stippen[i].classList.remove('actief');
-      i = (i + 1) % beelden.length;
+      i = (n + beelden.length) % beelden.length;
       beelden[i].classList.add('zichtbaar');
       if (stippen[i]) stippen[i].classList.add('actief');
-    }, 5000);
+    }
+    function start() {
+      if (rustig) return;
+      clearInterval(timer);
+      timer = setInterval(function () { ga(i + 1); }, 5000);
+    }
+    if (stippen[0]) stippen[0].classList.add('actief');
+    stippen.forEach(function (s, n) {
+      s.addEventListener('click', function () { ga(n); start(); });
+    });
+    fdSwipe(w, function () { ga(i + 1); start(); }, function () { ga(i - 1); start(); });
+    start();
   });
 })();
 
@@ -68,6 +100,7 @@
     else if (a === 'volgende') toon(huidig + 1);
     else if (a === 'sluit' || e.target === dlg) dlg.close();
   });
+  fdSwipe(img, function () { toon(huidig + 1); }, function () { toon(huidig - 1); });
   document.addEventListener('keydown', function (e) {
     if (!dlg.open) return;
     if (e.key === 'ArrowLeft') toon(huidig - 1);
